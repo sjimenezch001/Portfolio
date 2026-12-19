@@ -33,4 +33,4 @@ python clinical-risk-ml/src/train_clinical_risk.py
 ---
 
 **Author:** Santiago A. Jiménez — Industrial Engineer (*Engenharia de Produção*) & Data / BI Analyst • Joinville, Santa Catarina, Brazil  
-**LinkedIn:** [linkedin.com/in/santiago-a-jimenez-a9b199227](https://www.linkedin.com/in/santiago-a-jimenez-a9b199227)
+**LinkedIn:** [linkedin.com/in/santiago-a-jimenez](https://www.linkedin.com/in/santiago-a-jimenez)
