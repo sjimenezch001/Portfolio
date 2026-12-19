@@ -2,7 +2,7 @@
 
 End-to-end customer retention modeling on the **IBM Telco Customer Churn** dataset (`7,032` accounts, `26.58%` churn rate, `US$ 139,131/mo` MRR at risk). Upgrades a legacy single-notebook decision-tree analysis into a leak-free, probability-calibrated Scikit-Learn pipeline with **expected-value ROI threshold optimization** and holdout permutation importance.
 
-> **Executed Walkthrough Notebook:** Open [`notebooks/churnguard_analysis.ipynb`](notebooks/churnguard_analysis.ipynb) directly on GitHub (or via [nbviewer](https://nbviewer.org/github/sjimenezch001/Portfolio/blob/master/churnguard-analytics/notebooks/churnguard_analysis.ipynb)) to inspect the step-by-step code, benchmark tables, and inline charts.
+> **Executed Walkthrough Notebook:** Open [`notebooks/churnguard_analysis.ipynb`](notebooks/churnguard_analysis.ipynb) directly on GitHub to inspect the step-by-step code, benchmark tables, and inline charts.
 
 ---
 

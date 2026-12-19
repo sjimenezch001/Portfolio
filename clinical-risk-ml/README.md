@@ -2,7 +2,7 @@
 
 Rigorous small-cohort clinical risk modeling on the **Cleveland Heart Disease** benchmark (`n = 303` patients, `13` clinical features, `54.5%` positive prevalence). Upgrades a legacy single-split Logistic Regression notebook into a **5×5 Repeated Stratified Cross-Validation (25 folds)** protocol with probability calibration, **3 clinical operating modes** (screening vs triage vs confirmation), and a **sex/age subgroup performance audit**.
 
-> **Executed Walkthrough Notebook:** Open [`notebooks/clinical_risk_analysis.ipynb`](notebooks/clinical_risk_analysis.ipynb) directly on GitHub (or via [nbviewer](https://nbviewer.org/github/sjimenezch001/Portfolio/blob/master/clinical-risk-ml/notebooks/clinical_risk_analysis.ipynb)) to inspect the full 5×5 CV benchmark, reliability curve, operating modes, and subgroup audit.
+> **Executed Walkthrough Notebook:** Open [`notebooks/clinical_risk_analysis.ipynb`](notebooks/clinical_risk_analysis.ipynb) directly on GitHub to inspect the full 5×5 CV benchmark, reliability curve, operating modes, and subgroup audit.
 
 ---
 
