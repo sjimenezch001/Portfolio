@@ -1,0 +1,335 @@
+{
+  "meta": {
+    "dataset": "IBM Telco Customer Churn",
+    "total_customers": 7032,
+    "train_customers": 5274,
+    "test_customers": 1758,
+    "churn_rate_pct": 26.58,
+    "avg_monthly_charge_usd": 64.8,
+    "monthly_mrr_at_risk_usd": 139131
+  },
+  "economics_assumptions": {
+    "offer_cost_usd": 35.0,
+    "save_rate_pct": 35,
+    "retained_months": 6,
+    "gross_margin_pct": 70
+  },
+  "best_model": "HistGradientBoosting (Calibrated)",
+  "benchmarks": [
+    {
+      "model": "Logistic Regression",
+      "roc_auc": 0.84,
+      "pr_auc": 0.624,
+      "brier_score": 0.1381,
+      "recall_at_50": 0.574,
+      "precision_at_50": 0.652,
+      "f1_at_50": 0.61
+    },
+    {
+      "model": "Random Forest (Calibrated)",
+      "roc_auc": 0.84,
+      "pr_auc": 0.644,
+      "brier_score": 0.1376,
+      "recall_at_50": 0.505,
+      "precision_at_50": 0.657,
+      "f1_at_50": 0.571
+    },
+    {
+      "model": "HistGradientBoosting (Calibrated)",
+      "roc_auc": 0.842,
+      "pr_auc": 0.657,
+      "brier_score": 0.1365,
+      "recall_at_50": 0.514,
+      "precision_at_50": 0.663,
+      "f1_at_50": 0.579
+    }
+  ],
+  "optimal_roi_threshold": {
+    "threshold": 0.35,
+    "flagged_pct": 33.4,
+    "flagged_accounts_base": 2348,
+    "true_churners_caught_base": 1336,
+    "precision_pct": 56.9,
+    "recall_pct": 71.5,
+    "f1": 0.634,
+    "campaign_cost_usd": 82180,
+    "protected_margin_usd": 151795,
+    "net_roi_usd": 69615,
+    "roi_pct": 84.7
+  },
+  "roi_curve": [
+    {
+      "threshold": 0.1,
+      "flagged_pct": 64.9,
+      "flagged_accounts_base": 4564,
+      "true_churners_caught_base": 1768,
+      "precision_pct": 38.7,
+      "recall_pct": 94.6,
+      "f1": 0.55,
+      "campaign_cost_usd": 159740,
+      "protected_margin_usd": 193304,
+      "net_roi_usd": 33564,
+      "roi_pct": 21.0
+    },
+    {
+      "threshold": 0.15,
+      "flagged_pct": 56.0,
+      "flagged_accounts_base": 3936,
+      "true_churners_caught_base": 1692,
+      "precision_pct": 43.0,
+      "recall_pct": 90.6,
+      "f1": 0.583,
+      "campaign_cost_usd": 137760,
+      "protected_margin_usd": 186164,
+      "net_roi_usd": 48404,
+      "roi_pct": 35.1
+    },
+    {
+      "threshold": 0.2,
+      "flagged_pct": 49.0,
+      "flagged_accounts_base": 3448,
+      "true_churners_caught_base": 1596,
+      "precision_pct": 46.3,
+      "recall_pct": 85.4,
+      "f1": 0.6,
+      "campaign_cost_usd": 120680,
+      "protected_margin_usd": 176982,
+      "net_roi_usd": 56302,
+      "roi_pct": 46.7
+    },
+    {
+      "threshold": 0.25,
+      "flagged_pct": 44.3,
+      "flagged_accounts_base": 3112,
+      "true_churners_caught_base": 1524,
+      "precision_pct": 49.0,
+      "recall_pct": 81.6,
+      "f1": 0.612,
+      "campaign_cost_usd": 108920,
+      "protected_margin_usd": 169881,
+      "net_roi_usd": 60961,
+      "roi_pct": 56.0
+    },
+    {
+      "threshold": 0.3,
+      "flagged_pct": 39.1,
+      "flagged_accounts_base": 2748,
+      "true_churners_caught_base": 1452,
+      "precision_pct": 52.8,
+      "recall_pct": 77.7,
+      "f1": 0.629,
+      "campaign_cost_usd": 96180,
+      "protected_margin_usd": 163366,
+      "net_roi_usd": 67186,
+      "roi_pct": 69.9
+    },
+    {
+      "threshold": 0.35,
+      "flagged_pct": 33.4,
+      "flagged_accounts_base": 2348,
+      "true_churners_caught_base": 1336,
+      "precision_pct": 56.9,
+      "recall_pct": 71.5,
+      "f1": 0.634,
+      "campaign_cost_usd": 82180,
+      "protected_margin_usd": 151795,
+      "net_roi_usd": 69615,
+      "roi_pct": 84.7
+    },
+    {
+      "threshold": 0.4,
+      "flagged_pct": 28.4,
+      "flagged_accounts_base": 1996,
+      "true_churners_caught_base": 1212,
+      "precision_pct": 60.7,
+      "recall_pct": 64.9,
+      "f1": 0.627,
+      "campaign_cost_usd": 69860,
+      "protected_margin_usd": 137852,
+      "net_roi_usd": 67992,
+      "roi_pct": 97.3
+    },
+    {
+      "threshold": 0.45,
+      "flagged_pct": 24.1,
+      "flagged_accounts_base": 1692,
+      "true_churners_caught_base": 1076,
+      "precision_pct": 63.6,
+      "recall_pct": 57.6,
+      "f1": 0.604,
+      "campaign_cost_usd": 59220,
+      "protected_margin_usd": 123506,
+      "net_roi_usd": 64286,
+      "roi_pct": 108.6
+    },
+    {
+      "threshold": 0.5,
+      "flagged_pct": 20.6,
+      "flagged_accounts_base": 1448,
+      "true_churners_caught_base": 960,
+      "precision_pct": 66.3,
+      "recall_pct": 51.4,
+      "f1": 0.579,
+      "campaign_cost_usd": 50680,
+      "protected_margin_usd": 110814,
+      "net_roi_usd": 60134,
+      "roi_pct": 118.7
+    },
+    {
+      "threshold": 0.55,
+      "flagged_pct": 16.7,
+      "flagged_accounts_base": 1176,
+      "true_churners_caught_base": 796,
+      "precision_pct": 67.7,
+      "recall_pct": 42.6,
+      "f1": 0.523,
+      "campaign_cost_usd": 41160,
+      "protected_margin_usd": 92288,
+      "net_roi_usd": 51128,
+      "roi_pct": 124.2
+    },
+    {
+      "threshold": 0.6,
+      "flagged_pct": 12.7,
+      "flagged_accounts_base": 892,
+      "true_churners_caught_base": 628,
+      "precision_pct": 70.4,
+      "recall_pct": 33.6,
+      "f1": 0.455,
+      "campaign_cost_usd": 31220,
+      "protected_margin_usd": 73716,
+      "net_roi_usd": 42496,
+      "roi_pct": 136.1
+    },
+    {
+      "threshold": 0.65,
+      "flagged_pct": 10.4,
+      "flagged_accounts_base": 728,
+      "true_churners_caught_base": 544,
+      "precision_pct": 74.7,
+      "recall_pct": 29.1,
+      "f1": 0.419,
+      "campaign_cost_usd": 25480,
+      "protected_margin_usd": 63763,
+      "net_roi_usd": 38283,
+      "roi_pct": 150.2
+    },
+    {
+      "threshold": 0.7,
+      "flagged_pct": 7.7,
+      "flagged_accounts_base": 544,
+      "true_churners_caught_base": 420,
+      "precision_pct": 77.2,
+      "recall_pct": 22.5,
+      "f1": 0.348,
+      "campaign_cost_usd": 19040,
+      "protected_margin_usd": 49535,
+      "net_roi_usd": 30495,
+      "roi_pct": 160.2
+    },
+    {
+      "threshold": 0.75,
+      "flagged_pct": 5.5,
+      "flagged_accounts_base": 388,
+      "true_churners_caught_base": 328,
+      "precision_pct": 84.5,
+      "recall_pct": 17.6,
+      "f1": 0.291,
+      "campaign_cost_usd": 13580,
+      "protected_margin_usd": 38687,
+      "net_roi_usd": 25107,
+      "roi_pct": 184.9
+    },
+    {
+      "threshold": 0.8,
+      "flagged_pct": 2.9,
+      "flagged_accounts_base": 204,
+      "true_churners_caught_base": 184,
+      "precision_pct": 90.2,
+      "recall_pct": 9.9,
+      "f1": 0.178,
+      "campaign_cost_usd": 7140,
+      "protected_margin_usd": 22957,
+      "net_roi_usd": 15817,
+      "roi_pct": 221.5
+    },
+    {
+      "threshold": 0.85,
+      "flagged_pct": 0.6,
+      "flagged_accounts_base": 44,
+      "true_churners_caught_base": 40,
+      "precision_pct": 90.9,
+      "recall_pct": 2.1,
+      "f1": 0.042,
+      "campaign_cost_usd": 1540,
+      "protected_margin_usd": 5498,
+      "net_roi_usd": 3958,
+      "roi_pct": 257.0
+    }
+  ],
+  "feature_importance": [
+    {
+      "feature": "tenure",
+      "label": "Customer Tenure (Months)",
+      "importance_pct": 32.5
+    },
+    {
+      "feature": "Contract",
+      "label": "Contract Term (Month-to-Month vs Annual)",
+      "importance_pct": 32.2
+    },
+    {
+      "feature": "TotalCharges",
+      "label": "Cumulative Spend (US$)",
+      "importance_pct": 8.2
+    },
+    {
+      "feature": "InternetService",
+      "label": "Internet Service Tier (Fiber vs DSL)",
+      "importance_pct": 6.2
+    },
+    {
+      "feature": "MonthlyCharges",
+      "label": "Monthly Billing (US$)",
+      "importance_pct": 5.9
+    },
+    {
+      "feature": "OnlineSecurity",
+      "label": "Online Security Add-on",
+      "importance_pct": 4.6
+    },
+    {
+      "feature": "TechSupport",
+      "label": "Tech Support Add-on",
+      "importance_pct": 4.0
+    },
+    {
+      "feature": "PaperlessBilling",
+      "label": "Paperless Billing",
+      "importance_pct": 2.6
+    }
+  ],
+  "contract_segments": [
+    {
+      "segment": "Month-to-month",
+      "customers": 3875,
+      "churn_rate_pct": 42.7,
+      "avg_monthly_usd": 66.4,
+      "monthly_revenue_at_risk_usd": 120847
+    },
+    {
+      "segment": "One year",
+      "customers": 1472,
+      "churn_rate_pct": 11.3,
+      "avg_monthly_usd": 65.08,
+      "monthly_revenue_at_risk_usd": 14118
+    },
+    {
+      "segment": "Two year",
+      "customers": 1685,
+      "churn_rate_pct": 2.8,
+      "avg_monthly_usd": 60.87,
+      "monthly_revenue_at_risk_usd": 4165
+    }
+  ]
+}

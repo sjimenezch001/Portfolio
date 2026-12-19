@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "dataset": "Cleveland Heart Disease Clinical Benchmark",
+    "patients": 303,
+    "features": 13,
+    "positive_prevalence_pct": 54.5,
+    "cv_protocol": "5\u00d75 Repeated Stratified CV (25 folds)",
+    "oof_roc_auc": 0.916,
+    "oof_pr_auc": 0.914,
+    "oof_brier": 0.1114
+  },
+  "best_model": "Logistic Regression (L2)",
+  "benchmarks": [
+    {
+      "model": "Logistic Regression (L2)",
+      "roc_auc_mean": 0.919,
+      "roc_auc_std": 0.034,
+      "pr_auc_mean": 0.926,
+      "brier_score_mean": 0.1112
+    },
+    {
+      "model": "Random Forest (Calibrated)",
+      "roc_auc_mean": 0.916,
+      "roc_auc_std": 0.031,
+      "pr_auc_mean": 0.928,
+      "brier_score_mean": 0.1176
+    },
+    {
+      "model": "HistGradientBoosting (Calibrated)",
+      "roc_auc_mean": 0.904,
+      "roc_auc_std": 0.032,
+      "pr_auc_mean": 0.917,
+      "brier_score_mean": 0.1265
+    }
+  ],
+  "operating_modes": [
+    {
+      "id": "screening",
+      "name": "High-Sensitivity Screening",
+      "goal": "Minimize missed positive cases during initial preventive triage",
+      "threshold": 0.25,
+      "sensitivity_pct": 95.8,
+      "specificity_pct": 62.3,
+      "ppv_pct": 75.2,
+      "npv_pct": 92.5,
+      "flagged_pct": 69.3,
+      "tp": 158,
+      "fp": 52,
+      "tn": 86,
+      "fn": 7
+    },
+    {
+      "id": "balanced",
+      "name": "Balanced Clinical Triage",
+      "goal": "Balance false negatives and follow-up workload evenly",
+      "threshold": 0.5,
+      "sensitivity_pct": 89.7,
+      "specificity_pct": 81.2,
+      "ppv_pct": 85.1,
+      "npv_pct": 86.8,
+      "flagged_pct": 57.4,
+      "tp": 148,
+      "fp": 26,
+      "tn": 112,
+      "fn": 17
+    },
+    {
+      "id": "confirmation",
+      "name": "High-Specificity Confirmation",
+      "goal": "Minimize unnecessary invasive follow-up tests by raising PPV",
+      "threshold": 0.72,
+      "sensitivity_pct": 70.3,
+      "specificity_pct": 90.6,
+      "ppv_pct": 89.9,
+      "npv_pct": 71.8,
+      "flagged_pct": 42.6,
+      "tp": 116,
+      "fp": 13,
+      "tn": 125,
+      "fn": 49
+    }
+  ],
+  "calibration_bins": [
+    {
+      "bin": "0\u201320%",
+      "count": 79,
+      "mean_predicted_pct": 6.3,
+      "observed_positive_pct": 5.1
+    },
+    {
+      "bin": "20\u201340%",
+      "count": 38,
+      "mean_predicted_pct": 29.1,
+      "observed_positive_pct": 23.7
+    },
+    {
+      "bin": "40\u201360%",
+      "count": 21,
+      "mean_predicted_pct": 49.6,
+      "observed_positive_pct": 52.4
+    },
+    {
+      "bin": "60\u201380%",
+      "count": 59,
+      "mean_predicted_pct": 70.7,
+      "observed_positive_pct": 71.2
+    },
+    {
+      "bin": "80\u2013100%",
+      "count": 106,
+      "mean_predicted_pct": 92.8,
+      "observed_positive_pct": 93.4
+    }
+  ],
+  "subgroup_audit": [
+    {
+      "group_type": "Sex",
+      "subgroup": "Female (sex=0)",
+      "n": 96,
+      "prevalence_pct": 75.0,
+      "roc_auc": 0.929,
+      "sensitivity_pct": 98.6,
+      "specificity_pct": 75.0
+    },
+    {
+      "group_type": "Sex",
+      "subgroup": "Male (sex=1)",
+      "n": 207,
+      "prevalence_pct": 44.9,
+      "roc_auc": 0.896,
+      "sensitivity_pct": 82.8,
+      "specificity_pct": 82.5
+    },
+    {
+      "group_type": "Age Band",
+      "subgroup": "Age < 50",
+      "n": 88,
+      "prevalence_pct": 70.5,
+      "roc_auc": 0.926,
+      "sensitivity_pct": 96.8,
+      "specificity_pct": 65.4
+    },
+    {
+      "group_type": "Age Band",
+      "subgroup": "Age 50\u201359",
+      "n": 125,
+      "prevalence_pct": 52.0,
+      "roc_auc": 0.919,
+      "sensitivity_pct": 86.2,
+      "specificity_pct": 83.3
+    },
+    {
+      "group_type": "Age Band",
+      "subgroup": "Age 60+",
+      "n": 90,
+      "prevalence_pct": 42.2,
+      "roc_auc": 0.888,
+      "sensitivity_pct": 84.2,
+      "specificity_pct": 86.5
+    }
+  ],
+  "feature_importance": [
+    {
+      "feature": "ca",
+      "label": "Major Vessels Colored by Fluoroscopy (ca)",
+      "importance_pct": 32.1
+    },
+    {
+      "feature": "cp",
+      "label": "Chest Pain Type (cp)",
+      "importance_pct": 20.0
+    },
+    {
+      "feature": "thal",
+      "label": "Thalassemia Stress Defect (thal)",
+      "importance_pct": 15.7
+    },
+    {
+      "feature": "sex",
+      "label": "Patient Sex (sex)",
+      "importance_pct": 10.2
+    },
+    {
+      "feature": "oldpeak",
+      "label": "ST Depression Induced by Exercise (oldpeak)",
+      "importance_pct": 7.7
+    },
+    {
+      "feature": "thalach",
+      "label": "Max Heart Rate Achieved (thalach)",
+      "importance_pct": 4.4
+    },
+    {
+      "feature": "slope",
+      "label": "Peak Exercise ST Slope (slope)",
+      "importance_pct": 3.5
+    },
+    {
+      "feature": "trestbps",
+      "label": "Resting Blood Pressure (mm Hg)",
+      "importance_pct": 2.9
+    }
+  ]
+}
